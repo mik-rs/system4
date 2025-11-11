@@ -1,0 +1,366 @@
+/* Order Management Specific Styles */
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.order-header h1 {
+    font-size: 28px;
+    color: #1a2847;
+    margin: 0;
+}
+
+.export-btn {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.export-btn:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+/* Filter Section */
+.filter-section {
+    background: #d1d5db;
+    padding: 15px 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.filter-section label {
+    font-size: 14px;
+    color: #1a2847;
+    font-weight: 500;
+}
+
+.status-filter {
+    padding: 8px 35px 8px 12px;
+    border: 1px solid #9ca3af;
+    border-radius: 6px;
+    background: white;
+    font-size: 14px;
+    color: #1a2847;
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    outline: none;
+}
+
+.status-filter:focus {
+    border-color: #3b82f6;
+}
+
+/* Order Table Container */
+.order-table-container {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    overflow-x: auto;
+}
+
+.order-table-container h2 {
+    font-size: 18px;
+    color: #1a2847;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Order Table */
+.order-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.order-table thead {
+    background: #f9fafb;
+}
+
+.order-table th {
+    padding: 15px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: capitalize;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.order-table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+    transition: all 0.2s ease;
+}
+
+.order-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.order-table td {
+    padding: 18px 15px;
+    font-size: 14px;
+    color: #1a2847;
+    vertical-align: middle;
+}
+
+/* Order ID */
+.order-id {
+    font-weight: 600;
+    color: #1a2847;
+}
+
+/* Customer Info */
+.customer-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.customer-name {
+    font-weight: 500;
+    color: #1a2847;
+}
+
+.customer-email {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.customer-phone {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+/* Address Cell */
+.address-cell {
+    max-width: 200px;
+}
+
+.customer-address {
+    font-size: 13px;
+    color: #6b7280;
+    line-height: 1.4;
+    word-wrap: break-word;
+}
+
+/* Order Items */
+.order-items-cell {
+    max-width: 250px;
+}
+
+.items-summary {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+/* Amount */
+.amount {
+    font-weight: 600;
+    color: #1a2847;
+}
+
+/* Loading Cell */
+.loading-cell {
+    text-align: center;
+    padding: 40px !important;
+    color: #6b7280;
+    font-style: italic;
+}
+
+/* Date Time */
+.datetime {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: lowercase;
+}
+
+.status-badge.delivered {
+    background: #d1fae5;
+    color: #059669;
+}
+
+.status-badge.pending {
+    background: #fed7aa;
+    color: #ea580c;
+}
+
+.status-badge.processing {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.status-badge.shipped {
+    background: #e9d5ff;
+    color: #9333ea;
+}
+
+.status-badge.cancelled {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.status-badge.rejected {
+    background: #ffe4e6;
+    color: #be123c;
+}
+
+/* Action Buttons */
+.actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+    min-width: 200px;
+}
+
+.action-btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+/* Approve Button */
+.approve-btn {
+    background: #10b981;
+    color: white;
+}
+
+.approve-btn:hover {
+    background: #059669;
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+/* Reject Button */
+.reject-btn {
+    background: #ef4444;
+    color: white;
+}
+
+.reject-btn:hover {
+    background: #dc2626;
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3);
+}
+
+/* Ship Button */
+.ship-btn {
+    background: #9333ea;
+    color: white;
+}
+
+.ship-btn:hover {
+    background: #7e22ce;
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(147, 51, 234, 0.3);
+}
+
+/* Deliver Button */
+.deliver-btn {
+    background: #3b82f6;
+    color: white;
+}
+
+.deliver-btn:hover {
+    background: #2563eb;
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+/* Cancel Button */
+.cancel-btn {
+    background: #f59e0b;
+    color: white;
+}
+
+.cancel-btn:hover {
+    background: #d97706;
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+}
+
+/* Legacy confirm button (kept for compatibility) */
+.confirm-btn {
+    background: #10b981;
+    color: white;
+}
+
+.confirm-btn:hover {
+    background: #059669;
+    transform: scale(1.1);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .order-table-container {
+        overflow-x: auto;
+    }
+    
+    .order-table {
+        min-width: 1100px;
+    }
+}
+
+@media (max-width: 768px) {
+    .order-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    .export-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .filter-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .status-filter {
+        width: 100%;
+    }
+}

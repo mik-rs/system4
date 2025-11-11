@@ -1,0 +1,233 @@
+/* Sales Report Specific Styles */
+
+.sales-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.sales-title h1 {
+    font-size: 28px;
+    color: #1a2847;
+    margin: 0 0 5px 0;
+}
+
+.sales-title p {
+    color: #6b7280;
+    font-size: 14px;
+    margin: 0;
+}
+
+.sales-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.export-btn-outline {
+    background: white;
+    color: #6b7280;
+    border: 1px solid #d1d5db;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.export-btn-outline:hover {
+    background: #f9fafb;
+    border-color: #9ca3af;
+}
+
+.add-sales-btn {
+    background: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.add-sales-btn:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+/* Sales Stats Grid */
+.sales-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.sales-stat-card {
+    padding: 20px;
+    border-radius: 12px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.sales-stat-card.green {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.sales-stat-card.blue {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+}
+
+.sales-stat-card.purple {
+    background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+}
+
+.sales-stat-card.orange {
+    background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+}
+
+.stat-info h3 {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    opacity: 0.95;
+}
+
+.stat-number {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.stat-subtext {
+    font-size: 12px;
+    opacity: 0.9;
+}
+
+.stat-icon {
+    font-size: 40px;
+    opacity: 0.3;
+}
+
+/* Sales History Table */
+.sales-history-container {
+    background: white;
+    border-radius: 12px;
+    padding: 25px;
+    overflow-x: auto;
+}
+
+.sales-history-container h2 {
+    font-size: 18px;
+    color: #1a2847;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.sales-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.sales-table thead {
+    background: #f9fafb;
+}
+
+.sales-table th {
+    padding: 15px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: capitalize;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.sales-table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+    transition: all 0.2s ease;
+}
+
+.sales-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+.sales-table td {
+    padding: 18px 15px;
+    font-size: 14px;
+    color: #1a2847;
+}
+
+.date-cell {
+    font-weight: 500;
+    color: #1a2847;
+}
+
+.gallons-cell {
+    color: #6b7280;
+}
+
+.revenue-cell {
+    font-weight: 600;
+    color: #1a2847;
+}
+
+.transactions-cell {
+    color: #1a2847;
+}
+
+.avg-cell {
+    font-weight: 500;
+    color: #1a2847;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .sales-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .sales-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .sales-actions {
+        width: 100%;
+        flex-direction: column;
+    }
+    
+    .export-btn-outline,
+    .add-sales-btn {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .sales-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .sales-history-container {
+        overflow-x: auto;
+    }
+    
+    .sales-table {
+        min-width: 600px;
+    }
+}
